@@ -1,0 +1,2 @@
+User-agent: *
+Sitemap: https://theuri-tech.github.io/rextel-sitemap/sitemap.xml
